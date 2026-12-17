@@ -27,7 +27,7 @@
     "wrangler": "^4.154.0"
   },
   "dependencies": {
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "katex": "^0.19.1",
     "marked": "^18.1.1",
     "shiki": "^4.5.0"
